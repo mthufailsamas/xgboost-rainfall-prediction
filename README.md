@@ -1,5 +1,10 @@
 # Rainfall Prediction with XGBoost Regression
 
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![XGBoost Regression](https://img.shields.io/badge/XGBoost-Regression-006600)](https://xgboost.readthedocs.io/)
+[![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)](XGBoost_Rainfall_Prediction.ipynb)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2E8B57.svg)](LICENSE)
+
 This project predicts daily rainfall using an XGBoost regression model. It includes
 exploratory data analysis, data cleaning, time-series sequence generation,
 normalization, hyperparameter search, model evaluation, and prediction plotting.
