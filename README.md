@@ -1,4 +1,4 @@
-# Rainfall Prediction with XGBoost Regression
+# Rainfall Forecasting with XGBoost and Grid Search
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![XGBoost Regression](https://img.shields.io/badge/XGBoost-Regression-006600)](https://xgboost.readthedocs.io/)
